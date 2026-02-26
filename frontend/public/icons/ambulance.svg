@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="22" fill="#431407" opacity="0.7"/>
+  <!-- Ambulance body -->
+  <rect x="6" y="22" width="32" height="14" rx="2" fill="#f97316"/>
+  <!-- Cab section -->
+  <rect x="28" y="18" width="12" height="18" rx="2" fill="#ea580c"/>
+  <!-- Windshield -->
+  <rect x="30" y="19" width="8" height="6" rx="1" fill="#bae6fd" opacity="0.9"/>
+  <!-- Cross on side -->
+  <rect x="13" y="25" width="8" height="8" rx="0.5" fill="white"/>
+  <rect x="11" y="27" width="12" height="4" rx="0.5" fill="white"/>
+  <rect x="15" y="23" width="4" height="12" rx="0.5" fill="white"/>
+  <!-- Wheels -->
+  <circle cx="14" cy="37" r="4" fill="#1c1917"/>
+  <circle cx="14" cy="37" r="2" fill="#78716c"/>
+  <circle cx="34" cy="37" r="4" fill="#1c1917"/>
+  <circle cx="34" cy="37" r="2" fill="#78716c"/>
+  <!-- Siren light -->
+  <rect x="28" y="16" width="5" height="3" rx="1" fill="#ef4444"/>
+  <rect x="34" y="16" width="5" height="3" rx="1" fill="#3b82f6"/>
+</svg>

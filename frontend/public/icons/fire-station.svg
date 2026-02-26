@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Background circle -->
+  <circle cx="24" cy="24" r="22" fill="#450a0a" opacity="0.7"/>
+  <!-- Flame outer -->
+  <path d="M24 8 C20 14 14 18 16 26 C17 30 20 33 24 34 C28 33 31 30 32 26 C34 18 28 14 24 8Z"
+        fill="#ef4444"/>
+  <!-- Flame middle -->
+  <path d="M24 14 C22 18 18 21 20 26 C21 28 22.5 30 24 31 C25.5 30 27 28 28 26 C30 21 26 18 24 14Z"
+        fill="#f97316"/>
+  <!-- Flame inner -->
+  <path d="M24 20 C23 22 21 24 22 27 C22.5 28.5 23.5 29.5 24 30 C24.5 29.5 25.5 28.5 26 27 C27 24 25 22 24 20Z"
+        fill="#fef08a"/>
+  <!-- Base / station body -->
+  <rect x="12" y="33" width="24" height="9" rx="1.5" fill="#b91c1c"/>
+  <!-- Garage door -->
+  <rect x="17" y="34" width="14" height="7" rx="1" fill="#7f1d1d"/>
+</svg>

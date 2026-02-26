@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Drop shadow circle background -->
+  <circle cx="24" cy="24" r="22" fill="#052e16" opacity="0.6"/>
+  <!-- House body -->
+  <rect x="13" y="26" width="22" height="14" rx="1.5" fill="#16a34a"/>
+  <!-- Roof -->
+  <polygon points="24,10 8,26 40,26" fill="#22c55e"/>
+  <!-- Door -->
+  <rect x="20" y="32" width="8" height="8" rx="1" fill="#052e16"/>
+  <!-- Door knob -->
+  <circle cx="27" cy="36" r="1" fill="#4ade80"/>
+  <!-- Windows -->
+  <rect x="14" y="28" width="5" height="4" rx="0.5" fill="#4ade80" opacity="0.8"/>
+  <rect x="29" y="28" width="5" height="4" rx="0.5" fill="#4ade80" opacity="0.8"/>
+</svg>
